@@ -11,6 +11,9 @@ repository must be named poland-2026 for the WhatsApp preview to work.
 Background music: tap the ♪ Music button (bottom right) to choose:
   - Tennessee Whiskey  -> music.mp3
       (Colin's purchased copy, fades added, level-adjusted)
+  - Fairytale of New York -> music-fairytale.mp3
+      (Colin's purchased copy, The Pogues feat. Kirsty MacColl,
+       fades added, level-adjusted)
   - Christmas medley   -> music-christmas.mp3
       (synthesized instrumental medley of public-domain carols:
        Deck the Halls, God Rest Ye Merry Gentlemen, Jingle Bells,
@@ -22,4 +25,4 @@ The chosen track is remembered on each visitor's device; the default
 is Tennessee Whiskey. Starting the slideshow plays the chosen track.
 To change any track, replace its mp3 file keeping exactly the same
 name — no other changes needed.
-The "Play the trip" button runs a 48-photo slideshow with music.
+The "Play the trip" button runs a 47-photo slideshow with music.
